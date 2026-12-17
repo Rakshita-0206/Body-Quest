@@ -4,7 +4,7 @@
 
 Students help patient **Rohan** heal organ by organ across four progressive levels: identify organ functions, match diseases, choose healing foods, and diagnose symptoms — all on an interactive, responsive body map.
 
-🔗 **GitHub:** [github.com/Rakshita-0206/Body-Quest](https://github.com/Rakshita-0206/Body-Quest)
+🔗 **Live:** [utmt.org/body-quest](https://www.utmt.org/body-quest/)
 
 ---
 
